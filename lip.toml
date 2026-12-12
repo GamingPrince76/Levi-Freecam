@@ -1,0 +1,20 @@
+
+format = 4
+id = "github.com/GamingPrince76/Levi-Freecam"
+version = "3.0.0"
+
+[info]
+name = "Levi Freecam"
+description = "Native Android Freecam mod for Minecraft Bedrock, built for LeviLauncher and LeviLaunchroid."
+tags = ["utility", "freecam", "android"]
+logo = "https://raw.githubusercontent.com/GamingPrince76/Levi-Freecam/main/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = [
+    "https://github.com/GamingPrince76/Levi-Freecam/releases/download/v{{version}}/Freecam.mcmod"
+]

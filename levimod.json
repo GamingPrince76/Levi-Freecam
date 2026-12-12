@@ -1,18 +1,17 @@
-
 {
   "schema_version": 1,
   "id": "levifreecam",
-  "version": "2.0",
+  "version": "3.0.0",
   "minecraft_versions": [
-    "1.26.6*"
+    "1.26.70*"
   ],
-  "published_at": "2026-11-1T00:00:00Z",
+  "published_at": "2026-12-12T00:00:00Z",
   "info": {
     "name": "Levi Freecam",
     "author": "GamingPrince76",
     "description": "A standalone native Freecam mod for Minecraft Bedrock on Android, designed for LeviLauncher and LeviLaunchroid.",
     "homepage_url": "https://github.com/GamingPrince76/Levi-Freecam",
-    "icon": "icon.png",
+    "icon": "assets/icon.png",
     "tags": [
       "Utility",
       "Gameplay"
@@ -20,6 +19,6 @@
   },
   "download": {
     "type": "direct",
-    "url": "https://github.com/GamingPrince76/Levi-Freecam/releases/tag/v2.0/Levi-Freecam-v2.0.levipack"
+    "url": "https://github.com/GamingPrince76/Levi-Freecam/releases/download/v3.0.0/Freecam.mcmod"
   }
 }
